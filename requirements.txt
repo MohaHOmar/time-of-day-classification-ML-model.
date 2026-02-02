@@ -1,0 +1,12 @@
+pandas
+numpy
+datasets
+transformers
+evaluate
+scikit-learn
+matplotlib
+seaborn
+joblib
+Pillow
+tensorflow>=2.10
+accelerate
